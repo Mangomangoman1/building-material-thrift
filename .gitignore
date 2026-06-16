@@ -1,0 +1,12 @@
+# Preview / tooling artifacts
+.playwright-mcp/
+*-desktop.png
+*-mobile.png
+mobile-*.png
+sec-*.png
+home-*.png
+hero-*.png
+
+# OS
+.DS_Store
+Thumbs.db
